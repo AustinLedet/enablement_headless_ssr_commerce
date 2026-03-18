@@ -43,9 +43,9 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Tasks / TODOs
 
-- [ ] Replace placeholder values (`organizationId`, `accessToken`, `trackingId`) in [`lib/commerce-engine-config.ts`](lib/commerce-engine-config.ts) with real credentials.
-- [ ] Review and update the commerce engine configuration as needed for your use case.
-- [ ] Implement the recommendations engine definition and provider in [`components/providers/providers.tsx`](components/providers/providers.tsx).
+- [*] Replace placeholder values (`organizationId`, `accessToken`, `trackingId`) in [`lib/commerce-engine-config.ts`](lib/commerce-engine-config.ts) with real credentials.
+- [*] Review and update the commerce engine configuration as needed for your use case.
+- [*] Implement the recommendations engine definition and provider in [`components/providers/providers.tsx`](components/providers/providers.tsx).
 - [ ] Add a recommendation carousel to the homepage.
 - [ ] Implement the listing engine definition and provider in [`components/providers/providers.tsx`](components/providers/providers.tsx).
 - [ ] Create a new page at [`app/listing`](app/listing) to display product listings.

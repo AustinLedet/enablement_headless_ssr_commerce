@@ -37,4 +37,5 @@ export const {
   useSort,
   usePagination,
   useProductView,
+  usePopularViewed,
 } = engineDefinition.controllers;

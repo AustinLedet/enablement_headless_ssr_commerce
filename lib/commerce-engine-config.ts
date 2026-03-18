@@ -14,6 +14,7 @@ import {
   definePagination,
   defineProductView,
   ContextState,
+  defineRecommendations,
 } from "@coveo/headless-react/ssr-commerce";
 
 export const defaultContext: {
@@ -28,8 +29,8 @@ export const defaultContext: {
 
 export default {
   configuration: {
-    organizationId: "xxx",
-    accessToken: "xxx",
+    organizationId: "ibmfasttrackalenablement5fdoz0mu",
+    accessToken: "xxa5a0c55f-952e-415a-8672-b157c7ab66a4",
     context: {
       ...defaultContext,
       view: {
@@ -37,7 +38,7 @@ export default {
       },
     },
     analytics: {
-      trackingId: "xxx",
+      trackingId: "barca_sports_fasttrack",
     },
   },
   controllers: {
@@ -55,5 +56,10 @@ export default {
     sort: defineSort(),
     pagination: definePagination(),
     productView: defineProductView(),
+    popularViewed: defineRecommendations({
+      options: {
+        slotId: "c18cd79a-7612-4197-a8d0-a0db53fff47d",
+      },
+    }),
   },
 } satisfies CommerceEngineDefinitionOptions;

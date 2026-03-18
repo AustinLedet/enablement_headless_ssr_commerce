@@ -8,7 +8,7 @@ import {
   AvailableStaticState,
   engineDefinition,
 } from "./commerce-engine";
-import { getCartItemsWithMetadata } from "./cart-actions";
+// import { getCartItemsWithMetadata } from "./cart-actions";
 import { CommerceSearchParameters } from "@coveo/headless-react/ssr-commerce";
 import { defaultContext } from "./commerce-engine-config";
 
@@ -41,7 +41,7 @@ export async function fetchCoveoStaticState<Definition extends AvailableCommerce
   engineDefinition[definition].setNavigatorContextProvider(() => navigatorContext);
 
   // Fetches the cart items from the cart actions
-  const items = await getCartItemsWithMetadata();
+  // const items = await getCartItemsWithMetadata();
 
   // For recommendation engine definitions, we need to fetch the recommendations slots
   // This is done by creating an object with the slots as keys and setting them to enabled
@@ -61,7 +61,7 @@ export async function fetchCoveoStaticState<Definition extends AvailableCommerce
           parameters: urlParameters,
         },
       },
-      cart: { initialState: { items } },
+      cart: { initialState: {} },
       context: {
         ...defaultContext,
         view: {
