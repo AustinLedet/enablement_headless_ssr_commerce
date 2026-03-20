@@ -9,18 +9,9 @@ export default async function Home() {
   const navigatorContext = new NextJsNavigatorContext(headers());
   standaloneEngineDefinition.setNavigatorContextProvider(() => navigatorContext);
 
-  const items = [
-    {
-      productId: "sku123", // must match your catalog
-      quantity: 1,
-      price: 299.99,
-      name: "Paddleboard X",
-    },
-  ];
-
   const recsStaticState = await recommendationEngineDefinition.fetchStaticState({
     controllers: {
-      cart: { initialState: { items } },
+      cart: { initialState: {} },
       popularViewed: { enabled: true },
       context: {
         language: defaultContext.language,

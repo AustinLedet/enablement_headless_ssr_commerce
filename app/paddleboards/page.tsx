@@ -42,6 +42,7 @@ export default async function Listing() {
 
         <div style={{ flex: 2 }}>
           <Sort />
+          <div style={{ marginBottom: "2rem" }} />
           <ProductList />
           <Pagination />
         </div>

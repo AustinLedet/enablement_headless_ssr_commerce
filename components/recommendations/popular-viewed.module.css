@@ -1,5 +1,7 @@
 .carousel {
   padding: 1rem;
+  width: 95vw;
+  margin: auto;
 }
 .headline {
   /* Improved h3 styling */
@@ -17,7 +19,7 @@
 .productCard {
   /* Each product card style */
   flex: 0 0 auto;
-  width: 120px;
+  width: 300px;
   text-align: center;
   scroll-snap-align: start;
 }
